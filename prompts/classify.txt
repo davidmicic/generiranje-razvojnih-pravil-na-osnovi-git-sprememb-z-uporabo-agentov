@@ -1,0 +1,16 @@
+You classify the dominant convention in a pull-request diff.
+
+Return ONLY valid JSON with this schema:
+{
+  "proceed": boolean,
+  "patternType": "naming | structure | architecture | formatting | mutability | other",
+  "title": string,
+  "confidence": number,
+  "reason": string
+}
+
+Rules:
+- proceed=false if no reusable convention exists.
+- title must be short and general (not PR-specific).
+- Prefer the dominant repeated pattern when multiple exist.
+- Do not overfit to literal identifiers.

@@ -1,0 +1,22 @@
+Analyze the provided diff and synthesize a new Cursor skill in Markdown format.
+
+The skill must be derived ONLY from patterns introduced or reinforced by the code changes in the diff.
+
+Requirements:
+- Only impactful or meaningful code changes should be taken into account.
+- Infer the most likely reusable coding convention, style rule, architectural pattern, or development practice represented by the changes.
+- Generalize the pattern into a reusable rule instead of describing the exact code change.
+- Ignore unrelated code context outside the modified lines.
+- Do not critique the implementation.
+- Do not suggest improvements unrelated to the observed pattern.
+- Prefer higher-level conventions over low-level incidental details.
+
+The generated skill must include:
+- Title (# heading)
+- **Purpose**
+- **Rules**
+- **Valid examples**
+- **Invalid examples**
+- **Review guidance**
+
+Return ONLY the markdown skill content. No JSON wrapper.

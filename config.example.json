@@ -1,0 +1,19 @@
+{
+  "targetRepo": "owner/repository",
+  "mergedSinceHours": 300,
+  "ollama": {
+    "url": "http://127.0.0.1:11434/api/generate",
+    "model": "gemma4",
+    "temperature": 0,
+    "seed": 42
+  },
+  "gate": {
+    "minChangedLines": 5,
+    "allowedExtensions": [".ts", ".tsx", ".js", ".jsx", ".py", ".go", ".rs"],
+    "useLlmGate": true
+  },
+  "agent": {
+    "maxRetries": 1
+  },
+  "rulesDir": "rules"
+}

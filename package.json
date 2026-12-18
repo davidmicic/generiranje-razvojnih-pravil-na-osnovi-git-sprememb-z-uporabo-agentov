@@ -1,0 +1,11 @@
+{
+  "name": "deterministic-skill-synthesizer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bounded hybrid agent for synthesizing Cursor rules from GitHub PR diffs",
+  "scripts": {
+    "pipeline": "./scripts/pipeline.sh ./.diff_cache",
+    "process-pr": "./scripts/process-pr.sh",
+    "synthesize": "node scripts/agent-synthesize.js"
+  }
+}
